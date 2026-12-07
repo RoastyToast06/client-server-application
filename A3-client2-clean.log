@@ -1,0 +1,42 @@
+Script started on 2026-11-30 14:37:48-05:00 [TERM="xterm-256color" TTY="/dev/pts/4" COLUMNS="94" LINES="53"]
+[aidengomes@loki 4310-assignment3]$ ./client
+Please enter a username: chompy
+Welcome to the chat, chompy! You are now connected to the server.
+Send messages to all clients by using the format 'all::message'.
+Send messages to specific clients by using the format 'username::message'.
+To see a list of connected clients, type '/who'.
+To exit the chat, type '/bye'.
+
+> [ server ] chompy has connected to the server!
+> [ aiden ] hello everyone!
+> all::wassup!!
+> [ chompy ] wassup!!
+> [ server ] Acknowledged Packet: Message sent successfully.
+> [ aiden ] "encrpytion" is looking good...
+> all::fairly straightforward, just randomly shifting & unshifting characters
+> [ chompy ] fairly straightforward, just randomly shifting & unshifting characters
+> [ server ] Acknowledged Packet: Message sent successfully.
+> [ aiden ] hey chomps, you think this'll do??
+> aiden::well, it only works for the standard printable characters in ASCII values, so unless you use a different char like 'Ï' everything gets encoded
+> [ server ] Acknowledged Packet: Message sent successfully.
+> [ aiden ] makes sense. You can find the pi symbol in the server log to see it doesn't get encoded
+> all::so...need I say more??
+> [ chompy ] so...need I say more??
+> [ server ] Acknowledged Packet: Message sent successfully.
+> [ aiden ] oops, wrong recipient!
+> [ aiden ] one more thing: the commands aren't encoded (obviously)
+> [ aiden ] for example:
+> /who
+> [ server ] Connected clients:
+chompy
+aiden
+
+> [ aiden ] yeah, I think we're done here.
+> aiden::good seeing you, aiden. thanks for the good work!
+> [ server ] Acknowledged Packet: Message sent successfully.
+> /bye
+You're disconnected from the server. Goodbye!
+[aidengomes@loki 4310-assignment3]$ exit
+exit
+
+Script done on 2026-11-30 14:44:58-05:00 [COMMAND_EXIT_CODE="0"]

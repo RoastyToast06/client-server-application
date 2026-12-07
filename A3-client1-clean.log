@@ -1,0 +1,50 @@
+Script started on 2026-11-30 14:37:41-05:00 [TERM="xterm-256color" TTY="/dev/pts/3" COLUMNS="94" LINES="53"]
+[aidengomes@loki 4310-assignment3]$ ./client aiden
+Welcome to the chat, aiden! You are now connected to the server.
+Send messages to all clients by using the format 'all::message'.
+Send messages to specific clients by using the format 'username::message'.
+To see a list of connected clients, type '/who'.
+To exit the chat, type '/bye'.
+
+> [ server ] aiden has connected to the server!
+> [ server ] chompy has connected to the server!
+> all::hello everyone!
+> [ aiden ] hello everyone!
+> [ server ] Acknowledged Packet: Message sent successfully.
+> [ chompy ] wassup!!
+> all::"encrpytion" is looking good...
+> [ aiden ] "encrpytion" is looking good...
+> [ server ] Acknowledged Packet: Message sent successfully.
+> [ chompy ] fairly straightforward, just randomly shifting & unshifting characters
+> chompy::hey chomps, you think this'll do??
+> [ server ] Acknowledged Packet: Message sent successfully.
+> [ chompy ] well, it only works for the standard printable characters in ASCII values, so unless you use a different char like 'Ï' everything gets encoded
+> all::makes sense. You can find the pi symbol in the server log to see it doesn't get encoded
+> [ aiden ] makes sense. You can find the pi symbol in the server log to see it doesn't get encoded
+> [ server ] Acknowledged Packet: Message sent successfully.
+> [ chompy ] so...need I say more??
+> aiden::yeah, not much else to say about encoding and decoding
+> [ aiden ] yeah, not much else to say about encoding and decoding
+> [ server ] Acknowledged Packet: Message sent successfully.
+> chompy::oops, wrong recipient!
+> [ server ] Acknowledged Packet: Message sent successfully.
+> all::one more thing: the commands aren't encoded (obviously)
+> [ aiden ] one more thing: the commands aren't encoded (obviously)
+> [ server ] Acknowledged Packet: Message sent successfully.
+> all::for example:
+> [ aiden ] for example:
+> [ server ] Acknowledged Packet: Message sent successfully.
+> all::yeah, I think we're done here.
+> [ aiden ] yeah, I think we're done here.
+> [ server ] Acknowledged Packet: Message sent successfully.
+> [ chompy ] good seeing you, aiden. thanks for the good work!
+> [ server ] chompy has disconnected from the server.
+> all::alright, thanks for the course!
+> [ aiden ] alright, thanks for the course!
+> [ server ] Acknowledged Packet: Message sent successfully.
+> /bye
+You're disconnected from the server. Goodbye!
+[aidengomes@loki 4310-assignment3]$ exit
+exit
+
+Script done on 2026-11-30 14:45:13-05:00 [COMMAND_EXIT_CODE="0"]
